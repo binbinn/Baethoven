@@ -169,3 +169,12 @@
 .research-card-v2 .card-symbol.icon-image {display:block;line-height:normal;object-fit:contain;}
 .critique-tile .topic-symbol {display:inline-flex;align-items:center;justify-content:center;line-height:44px;width:44px;height:44px;font-size:32px;opacity:1;}
 .critique-essay .essay-icon {display:inline-flex;align-items:center;justify-content:center;line-height:44px;width:44px;height:44px;font-size:32px;}
+
+/* Verified icon frame dimensions from the original Figma file.
+   Exact original artwork is currently present for Gender; remaining glyphs
+   are temporary and must not be represented as imported Figma images. */
+.research-card-v2 .card-top .card-symbol {box-sizing:border-box;width:43px;height:43px;min-width:43px;flex:0 0 43px;display:flex;align-items:center;justify-content:center;line-height:1;}
+.research-card-v2 .card-top .card-symbol.icon-image {display:block;object-fit:contain;}
+.critique-tile .topic-symbol {box-sizing:border-box;width:44px;height:44px;min-width:44px;display:flex;align-items:center;justify-content:flex-start;line-height:1;}
+.critique-essay .essay-icon {box-sizing:border-box;width:45px;height:46px;min-width:45px;display:flex;align-items:center;justify-content:flex-start;line-height:1;}
+@media(prefers-reduced-motion:reduce){.research-card-v2 .card-top .card-symbol.icon-image{transition:none;}}
