@@ -1,0 +1,122 @@
+
+/* DH101 website Figma revision 2026-12-02. Layered over original site.css. */
+:root { --v2-burgundy:#4c0405; --v2-panel:#f8eee9; }
+.v2-container {width:min(calc(100% - 60px),1200px);margin-inline:auto}
+.v2-page-title {font:700 clamp(30px,3.1vw,48px)/1.2 'Work Sans',sans-serif;text-align:center;color:var(--v2-burgundy);margin:0 0 72px}
+.v2-story h2{font:700 28px/1.3 'Work Sans',sans-serif;color:var(--v2-burgundy);margin:0 0 50px}
+.v2-story {margin-bottom:88px;scroll-margin-top:120px}
+.v2-story p {font:400 16px/1.7 'Work Sans',sans-serif;white-space:pre-line;margin:24px 0 0}
+.narrative-full{padding-block:90px 100px}
+.narrative-full .v2-page-title{margin-bottom:96px}
+.narrative-full .v2-story:last-child{margin-bottom:0}
+.viz-figure{margin:44px auto 0;width:min(100%,996px)}
+.viz-figure img{width:100%;height:auto;object-fit:contain}
+.v2-story .v2-page-title{margin:100px 0 65px}
+.research-card-v2 {background:#f8eee9!important;min-height:320px!important;display:flex;flex-direction:column;padding:34px!important;box-shadow:none!important;border-radius:9px!important}
+.research-card-v2 .card-top {display:flex;align-items:center;justify-content:space-between;min-height:52px;gap:18px;margin-bottom:20px}
+.research-card-v2 .card-symbol {font:500 40px/1 'Work Sans',sans-serif;color:var(--wine);display:inline-flex;align-items:center;justify-content:center;width:44px;flex:0 0 44px}
+.research-card-v2 .card-label{color:var(--wine);font-size:12px;white-space:nowrap;display:flex;align-items:center;gap:14px}
+.research-card-v2 .card-label b{font-weight:500;font-size:16px}
+.research-card-v2 h3{color:var(--wine);font-size:20px;line-height:1.3;max-width:180px;margin-bottom:28px}
+.research-card-v2 p{font-size:15px;line-height:1.65;margin:0}
+.research-card-v2:hover {background:#fff8f4!important;transform:translateY(-9px) rotate(-.25deg)}
+.research-card-v2:hover .card-symbol{transform:scale(1.12) rotate(-5deg)}
+.research-card-v2 .card-symbol{transition:transform .3s ease}
+.questions {background:linear-gradient(180deg,#771b1d 0%,#701b1e 88%,#651617 100%)}
+.critique-intro{padding:96px 0 76px;color:#fff;background:#71191c}
+.critique-intro .v2-page-title{color:#fff;margin:0 0 10px}
+.critique-deck{text-align:center;font-size:17px;line-height:1.5;margin:0 0 70px}
+.critique-grid{width:min(100%,996px);margin:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.critique-tile{display:flex;position:relative;flex-direction:column;min-height:302px;padding:32px;background:var(--v2-panel);border-radius:8px;color:var(--wine);transition:transform .3s,box-shadow .3s}
+.critique-tile:hover{transform:translateY(-8px);box-shadow:0 16px 35px #2600005e}
+.critique-tile .topic-symbol{font-size:38px;line-height:1;opacity:.75;width:48px;height:48px}
+.critique-tile .tile-num{position:absolute;right:31px;top:26px;font-size:14px}
+.critique-tile h2{font-size:22px;line-height:1.35;margin:20px 0 12px}
+.critique-tile p{color:#201a1a;font-size:16px;margin:0 0 25px}
+.critique-tile .tile-cta{align-self:flex-end;margin-top:auto;background:var(--wine);color:#fff;font-size:12px;border-radius:100px;padding:9px 17px;transition:background .2s,transform .2s}
+.critique-tile:hover .tile-cta{background:#8a2022;transform:translateX(3px)}
+.critique-essays{padding-top:90px;padding-bottom:118px}
+.critique-essay{display:grid;grid-template-columns:58px 1fr;gap:24px;margin-bottom:110px;scroll-margin-top:120px}
+.critique-essay:last-child{margin-bottom:0}
+.essay-icon{font-size:39px;line-height:1;color:#9b3638}
+.critique-essay h2{max-width:1080px;color:var(--wine);font-size:26px;line-height:1.35;margin:0 0 32px}
+.critique-essay p{font-size:16px;line-height:1.7;white-space:pre-line;margin:0 0 20px}
+.about-new{background:var(--wine);color:white;padding:85px 0 100px}
+.about-new .v2-page-title{color:#fff;margin-bottom:140px}
+.member-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:45px;row-gap:130px}
+.member{text-align:center;display:flex;flex-direction:column;align-items:center}
+.member-photo{width:163px;height:163px;border-radius:50%;object-fit:cover;background:white;margin-bottom:34px;transition:transform .32s,box-shadow .32s}
+.member:hover .member-photo{transform:translateY(-9px) scale(1.065);box-shadow:0 18px 34px #0005}
+.member h2{font-size:21px;line-height:1.4;margin:0 0 9px}
+.member-role{font-size:14px;font-weight:700;line-height:1.45;margin:0}
+.member-major{font-size:13px;line-height:1.4;color:#efe0df;margin:0 0 27px}
+.member-bio{font-size:15px;line-height:1.47;white-space:pre-line;flex:1;margin:0 0 26px}
+.member-music{font-size:14px;line-height:1.48;font-style:italic;margin:0 0 27px}
+.member-social{font-size:27px;line-height:1;font-weight:800;color:white}
+.acknowledgements{min-height:784px;padding:90px 0;color:var(--wine);background:#fff;text-align:center}
+.acknowledgements h2{font-size:44px;line-height:1.2;margin:0 0 50px}
+.acknowledgements p{font-size:17px;max-width:1020px;margin:auto;line-height:1.7}
+.sources-page{padding-top:80px;padding-bottom:110px}
+.sources-page .v2-page-title{margin-bottom:80px}
+.source-heading{color:var(--wine);font-size:26px;line-height:1.3;margin:70px 0 34px}
+.dataset-links{display:flex;gap:20px;flex-wrap:wrap}
+.dataset-links a{display:inline-flex;padding:13px 20px;border-radius:100px;background:var(--wine);color:#fff;font-size:14px;transition:background .25s,transform .25s}
+.dataset-links a:hover{background:#902629;transform:translateY(-3px)}
+.bibliography{width:min(100%,996px);margin:auto}
+.source-entry{padding:21px 18px;border-bottom:1px solid #e5d7d7;scroll-margin-top:120px}
+.source-entry summary{font-size:15px;font-weight:700;color:#262121;line-height:1.55;cursor:pointer;list-style:none;position:relative;padding-right:34px}
+.source-entry summary::-webkit-details-marker{display:none}
+.source-entry summary:after{content:'⌄';position:absolute;right:0;top:0;color:var(--wine);transition:transform .2s}
+.source-entry[open] summary:after{transform:rotate(180deg)}
+.source-entry summary:hover{color:var(--wine)}
+.source-entry p{font-size:15px;line-height:1.7;padding:20px 12px 0;margin:0;color:#514949}
+.media-credits p{font-size:15px;line-height:1.7;overflow-wrap:anywhere}
+.media-credits a{text-decoration:underline;text-underline-offset:4px;color:var(--wine)}
+/* Existing scroll animations and pinned controls preserved. */
+@media(max-width:1100px){
+.research-card-v2{padding:25px!important}
+.research-card-v2 .card-label{gap:8px;font-size:10px}
+.member-grid{gap:60px 24px}
+.member-bio{font-size:14px}
+}
+@media(max-width:780px){
+.v2-container{width:calc(100% - 40px)}
+.v2-page-title{margin-bottom:48px}
+.narrative-full{padding-top:70px}
+.v2-story h2{font-size:24px;margin-bottom:25px}
+.v2-story{margin-bottom:75px}
+.critique-intro{padding:76px 0}
+.critique-grid{gap:15px}
+.critique-tile{padding:23px;min-height:275px}
+.critique-tile h2{font-size:19px}
+.critique-essay{grid-template-columns:40px 1fr;gap:15px;margin-bottom:75px}
+.critique-essay h2{font-size:22px}
+.member-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:85px 35px}
+.about-new .v2-page-title{margin-bottom:75px}
+.acknowledgements{min-height:540px}
+.acknowledgements h2{font-size:34px}
+.acknowledgements p{font-size:15px}
+.research-card-v2{min-height:235px!important}
+}
+@media(max-width:560px){
+.research-card-v2{padding:26px!important}
+.research-card-v2 .card-top{margin-bottom:12px}
+.research-card-v2 h3{margin-bottom:18px}
+.critique-grid{grid-template-columns:1fr}
+.critique-tile{min-height:245px}
+.critique-essay{grid-template-columns:1fr;gap:10px}
+.critique-essay h2{font-size:20px}
+.critique-essay p{font-size:14px}
+.member-grid{grid-template-columns:1fr;gap:85px;max-width:460px;margin:auto}
+.member-bio{font-size:15px}
+.member-photo{margin-bottom:22px}
+.about-new{padding:65px 0 90px}
+.about-new .v2-page-title{margin-bottom:65px}
+.acknowledgements{padding:65px 0;min-height:400px}
+.acknowledgements h2{font-size:28px}
+.source-heading{margin-top:50px}
+.source-entry{padding:16px 7px}
+.source-entry summary{font-size:13px}
+.source-entry p{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){.research-card-v2,.member-photo,.critique-tile,.dataset-links a,.source-entry summary:after{transition:none!important}}
