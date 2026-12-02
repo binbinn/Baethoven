@@ -178,3 +178,16 @@
 .critique-tile .topic-symbol {box-sizing:border-box;width:44px;height:44px;min-width:44px;display:flex;align-items:center;justify-content:flex-start;line-height:1;}
 .critique-essay .essay-icon {box-sizing:border-box;width:45px;height:46px;min-width:45px;display:flex;align-items:center;justify-content:flex-start;line-height:1;}
 @media(prefers-reduced-motion:reduce){.research-card-v2 .card-top .card-symbol.icon-image{transition:none;}}
+
+/* Figma measured icon slot geometry; vector/image assets maintain original ratio.
+   Figma original dimensions: research 43/43/42; critique 44 (bias essay 45x46). */
+.research-card-v2 .card-top{min-height:52px;gap:18px;align-items:center;}
+.research-card-v2 .card-symbol{width:43px;height:43px;min-width:43px;flex:0 0 43px;display:flex;align-items:center;justify-content:center;line-height:1;box-sizing:border-box;}
+.research-card-v2 .icon-image {object-fit:contain;}
+.critique-tile .topic-symbol{width:44px;height:44px;min-width:44px;flex:0 0 44px;display:flex;align-items:center;justify-content:center;line-height:1;}
+.critique-essay .essay-icon{width:44px;height:44px;min-width:44px;display:flex;align-items:center;justify-content:center;line-height:1;}
+@media(max-width:560px){
+ .research-card-v2 .card-symbol{width:43px;height:43px;flex-basis:43px;}
+ .critique-tile .topic-symbol{width:44px;height:44px;flex-basis:44px;}
+}
+/* End Figma measured icon slot geometry */
