@@ -159,3 +159,13 @@
 /* Pixel-exact Figma icon: original Gender Representation asset at 43 × 43 px. */
 .research-card-v2 .card-symbol.icon-image {width:43px;height:43px;flex:0 0 43px;display:block;object-fit:contain;max-width:none;transition:transform .3s ease;}
 .research-card-v2 .card-symbol.icon-image:hover {transform:scale(1.08);}
+
+
+/* Figma measured icon layout, without substituting invented artwork.
+   Remaining text glyphs are placeholders pending original asset export. */
+.research-card-v2 .card-top {align-items:flex-start;min-height:43px;}
+.research-card-v2 .card-symbol {width:43px;height:43px;flex:0 0 43px;min-width:43px;line-height:43px;font-size:32px;display:inline-flex;align-items:center;justify-content:center;}
+.research-card-v2:nth-child(3) .card-symbol {width:42px;height:42px;flex-basis:42px;min-width:42px;line-height:42px;}
+.research-card-v2 .card-symbol.icon-image {display:block;line-height:normal;object-fit:contain;}
+.critique-tile .topic-symbol {display:inline-flex;align-items:center;justify-content:center;line-height:44px;width:44px;height:44px;font-size:32px;opacity:1;}
+.critique-essay .essay-icon {display:inline-flex;align-items:center;justify-content:center;line-height:44px;width:44px;height:44px;font-size:32px;}
