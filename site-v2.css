@@ -155,3 +155,7 @@
  .interactive-embed--tableau {height:600px;min-height:600px;}
  .interactive-embed--map {height:600px;}
 }
+
+/* Exact Figma source icon: gender representation, 43 × 43px */
+.research-card-v2 .figma-card-icon {width:43px;height:43px;flex:0 0 43px;object-fit:contain;display:block;transition:transform .3s ease}
+.research-card-v2:hover .figma-card-icon {transform:scale(1.1)}
