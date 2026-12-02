@@ -34,13 +34,28 @@ jobs:
                   raise SystemExit(f'Not a PNG: {filename}')
               print(f'Verified {filename}: {len(data)} bytes')
           PYICON
-      - name: Commit icons to main
+      - name: Safely merge originals into latest main
         shell: bash
         run: |
+          set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/icon-*.png
-          if ! git diff --staged --quiet; then
-            git commit -m 'Add exact Figma card icons'
-            git push
-          fi
+          mkdir -p "$RUNNER_TEMP/original-icons"
+          cp assets/icon-*.png "$RUNNER_TEMP/original-icons/"
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            mkdir -p assets
+            cp "$RUNNER_TEMP/original-icons/"*.png assets/
+            git add assets/icon-*.png
+            if git diff --cached --quiet; then
+              echo "All original Figma icons already committed."
+              exit 0
+            fi
+            git commit -m 'Store exact original Figma icon PNGs'
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Main advanced during export; retrying against the latest commit."
+          done
+          exit 1
