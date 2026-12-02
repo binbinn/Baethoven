@@ -156,6 +156,6 @@
  .interactive-embed--map {height:600px;}
 }
 
-/* Exact Figma source icon: gender representation, 43 × 43px */
-.research-card-v2 .figma-card-icon {width:43px;height:43px;flex:0 0 43px;object-fit:contain;display:block;transition:transform .3s ease}
-.research-card-v2:hover .figma-card-icon {transform:scale(1.1)}
+/* Pixel-exact Figma icon: original Gender Representation asset at 43 × 43 px. */
+.research-card-v2 .card-symbol.icon-image {width:43px;height:43px;flex:0 0 43px;display:block;object-fit:contain;max-width:none;transition:transform .3s ease;}
+.research-card-v2 .card-symbol.icon-image:hover {transform:scale(1.08);}
