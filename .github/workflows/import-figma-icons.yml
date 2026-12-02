@@ -1,0 +1,43 @@
+name: Import original Figma icons
+on:
+  push:
+    paths:
+      - '.github/workflows/import-figma-icons.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import-icons:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Download exact Figma artwork
+        run: |
+          set -euo pipefail
+          mkdir -p assets
+          curl -fLsS --retry 3 'https://www.figma.com/api/mcp/asset/51119bab-47b9-4259-83ff-c655082a7258/e1d10.png' -o assets/icon-gender.png
+          curl -fLsS --retry 3 'https://www.figma.com/api/mcp/asset/51119bab-47b9-4259-83ff-c655082a7258/fb3f6.png' -o assets/icon-composer.png
+          curl -fLsS --retry 3 'https://www.figma.com/api/mcp/asset/51119bab-47b9-4259-83ff-c655082a7258/8354e.png' -o assets/icon-war.png
+          curl -fLsS --retry 3 'https://www.figma.com/api/mcp/asset/13637d14-90ab-4d5c-80be-d139d192567e/4ed96.png' -o assets/icon-data-origins.png
+          curl -fLsS --retry 3 'https://www.figma.com/api/mcp/asset/13637d14-90ab-4d5c-80be-d139d192567e/03b79.png' -o assets/icon-preservation.png
+          curl -fLsS --retry 3 'https://www.figma.com/api/mcp/asset/13637d14-90ab-4d5c-80be-d139d192567e/09f79.png' -o assets/icon-bias.png
+          curl -fLsS --retry 3 'https://www.figma.com/api/mcp/asset/13637d14-90ab-4d5c-80be-d139d192567e/ed92f.png' -o assets/icon-missing.png
+          python3 - <<'PY'
+          import pathlib
+          for p in pathlib.Path('assets').glob('icon-*.png'):
+              b = p.read_bytes()
+              if not b.startswith(bytes.fromhex('89504e470d0a1a0a')) or len(b) < 100:
+                  raise SystemExit(f'Invalid PNG: {p}')
+              print(f'{p}: {len(b)} bytes')
+          PY
+      - name: Commit permanent original icon assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/icon-*.png
+          if ! git diff --cached --quiet; then
+            git commit -m "Store exact Figma icon PNG assets"
+            git push
+          fi
