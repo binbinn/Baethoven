@@ -197,3 +197,9 @@
    except Bias & Power (45×46). */
 .critique-essay .essay-icon{width:44px;height:44px;min-width:44px;flex:0 0 44px}
 .critique-essay#power .essay-icon{width:45px;height:46px;min-width:45px;flex-basis:45px}
+
+/* Figma exact icon sizing for research questions and critique cards */
+.research-card-v2 .card-symbol--original{width:43px!important;height:43px!important;flex:0 0 43px!important;max-width:none;object-fit:contain;display:block;}
+.research-card-v2:hover .card-symbol--original{transform:translateY(-2px);}
+.critique-tile .topic-symbol{width:44px;height:44px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.critique-essay .essay-icon{width:44px;height:44px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
