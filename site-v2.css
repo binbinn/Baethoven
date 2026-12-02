@@ -156,65 +156,9 @@
  .interactive-embed--map {height:600px;}
 }
 
-/* Pixel-exact Figma icon: original Gender Representation asset at 43 × 43 px. */
-.research-card-v2 .card-symbol.icon-image {width:43px;height:43px;flex:0 0 43px;display:block;object-fit:contain;max-width:none;transition:transform .3s ease;}
-.research-card-v2 .card-symbol.icon-image:hover {transform:scale(1.08);}
-
-
-/* Figma measured icon layout, without substituting invented artwork.
-   Remaining text glyphs are placeholders pending original asset export. */
-.research-card-v2 .card-top {align-items:flex-start;min-height:43px;}
-.research-card-v2 .card-symbol {width:43px;height:43px;flex:0 0 43px;min-width:43px;line-height:43px;font-size:32px;display:inline-flex;align-items:center;justify-content:center;}
-.research-card-v2:nth-child(3) .card-symbol {width:42px;height:42px;flex-basis:42px;min-width:42px;line-height:42px;}
-.research-card-v2 .card-symbol.icon-image {display:block;line-height:normal;object-fit:contain;}
-.critique-tile .topic-symbol {display:inline-flex;align-items:center;justify-content:center;line-height:44px;width:44px;height:44px;font-size:32px;opacity:1;}
-.critique-essay .essay-icon {display:inline-flex;align-items:center;justify-content:center;line-height:44px;width:44px;height:44px;font-size:32px;}
-
-/* Verified icon frame dimensions from the original Figma file.
-   Exact original artwork is currently present for Gender; remaining glyphs
-   are temporary and must not be represented as imported Figma images. */
-.research-card-v2 .card-top .card-symbol {box-sizing:border-box;width:43px;height:43px;min-width:43px;flex:0 0 43px;display:flex;align-items:center;justify-content:center;line-height:1;}
-.research-card-v2 .card-top .card-symbol.icon-image {display:block;object-fit:contain;}
-.critique-tile .topic-symbol {box-sizing:border-box;width:44px;height:44px;min-width:44px;display:flex;align-items:center;justify-content:flex-start;line-height:1;}
-.critique-essay .essay-icon {box-sizing:border-box;width:45px;height:46px;min-width:45px;display:flex;align-items:center;justify-content:flex-start;line-height:1;}
-@media(prefers-reduced-motion:reduce){.research-card-v2 .card-top .card-symbol.icon-image{transition:none;}}
-
-/* Exact Figma icon assets and sizes, preserving source bitmap geometry */
-.research-card-v2 .card-top {align-items:flex-start; min-height:64px; margin-bottom:13px;}
-.research-card-v2 .card-symbol.icon-image {display:block;flex:none;width:43px;height:43px;max-width:none;object-fit:contain;margin-top:12px;transition:transform .3s ease;}
-.research-card-v2 .card-symbol.icon-image[src$="icon-war.png"] {width:42px;height:42px;}
-.research-card-v2 .card-label {margin-top:0;align-self:flex-start;}
-.critique-tile .topic-symbol.icon-image {display:block;width:44px;height:44px;object-fit:contain;opacity:1;flex:none;}
-.critique-essay .essay-icon.icon-image {display:block;width:44px;height:44px;object-fit:contain;margin-top:12px;}
-.critique-essay .essay-icon.icon-image[src$="icon-bias.png"]{width:45px;height:46px;}
-@media(max-width:560px) {
- .research-card-v2 .card-top {min-height:64px;margin-bottom:13px;}
- .research-card-v2 .card-symbol.icon-image {width:43px;height:43px;}
- .research-card-v2 .card-symbol.icon-image[src$="icon-war.png"]{width:42px;height:42px;}
- .critique-tile .topic-symbol.icon-image {width:44px;height:44px;}
-}
-
-/* Figma-verified intrinsic icon slots, without substituting artwork. */
-.research-card-v2:nth-child(3) .card-top .card-symbol {width:42px;height:42px;min-width:42px;flex:0 0 42px;}
-.critique-essay:not(#power) .essay-icon {width:44px;height:44px;min-width:44px;}
-.critique-essay#power .essay-icon {width:45px;height:46px;min-width:45px;}
-
-/* Exact layer measurements from Figma; keep replacement icons at their source dimensions. */
-.research-card-v2 .card-symbol.icon-image{display:block;width:43px;height:43px;max-width:none;object-fit:contain;flex:0 0 43px;}
-.research-card-v2 .card-symbol.icon-image[src$="icon-war.png"]{width:42px;height:42px;flex-basis:42px;}
-.critique-tile .topic-symbol{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;line-height:44px;flex:0 0 44px;}
-.critique-essay .essay-icon{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;line-height:44px;}
-
-
-/* Exact Figma icon dimensions and stable positioning */
-.research-card-v2 img.card-symbol.icon-image{width:43px;height:43px;max-width:43px;max-height:43px;flex:0 0 43px;object-fit:contain;transform:none}
-.research-card-v2 .card-top{align-items:center;gap:16px}
-.research-card-v2:hover .card-symbol{transform:none}
-.icon-slot{position:relative;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
-.icon-slot img{position:relative;display:block;width:100%;height:100%;object-fit:contain;max-width:none;z-index:1}
-.icon-slot img[hidden],.icon-slot .icon-fallback[hidden]{display:none}
-.icon-slot .icon-fallback{position:absolute;inset:0;display:grid;place-items:center;color:var(--wine)}
-.research-card-v2 .card-symbol.icon-slot{width:42px;height:42px;min-width:42px;flex:0 0 42px;font-size:32px}
-.critique-tile .topic-symbol.icon-slot{width:44px;height:44px;min-width:44px;opacity:1;line-height:1}
-.critique-essay .essay-icon.icon-slot{width:44px;height:44px;min-width:44px;line-height:1}
-.critique-essay#power .essay-icon.icon-slot{width:45px;height:46px}
+/* Figma-verified original icon dimensions and spacing */
+.research-card-v2 .card-symbol--original{display:block!important;flex:0 0 auto!important;width:43px!important;height:43px!important;object-fit:contain;max-width:none;}
+.research-card-v2:hover .card-symbol--original{transform:translateY(-2px);}
+.critique-tile .topic-symbol{box-sizing:content-box;width:44px;height:44px;font-size:38px;line-height:44px;}
+.critique-essay .essay-icon{width:44px;height:44px;font-size:38px;line-height:44px;flex:0 0 44px;}
+@media(max-width:560px){.research-card-v2 .card-symbol--original{width:43px!important;height:43px!important;}}
