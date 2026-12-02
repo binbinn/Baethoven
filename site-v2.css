@@ -205,16 +205,7 @@
 .critique-tile .topic-symbol{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;line-height:44px;flex:0 0 44px;}
 .critique-essay .essay-icon{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;line-height:44px;}
 
-
-/* Exact Figma icon dimensions and stable positioning */
-.research-card-v2 img.card-symbol.icon-image{width:43px;height:43px;max-width:43px;max-height:43px;flex:0 0 43px;object-fit:contain;transform:none}
-.research-card-v2 .card-top{align-items:center;gap:16px}
-.research-card-v2:hover .card-symbol{transform:none}
-.icon-slot{position:relative;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
-.icon-slot img{position:relative;display:block;width:100%;height:100%;object-fit:contain;max-width:none;z-index:1}
-.icon-slot img[hidden],.icon-slot .icon-fallback[hidden]{display:none}
-.icon-slot .icon-fallback{position:absolute;inset:0;display:grid;place-items:center;color:var(--wine)}
-.research-card-v2 .card-symbol.icon-slot{width:42px;height:42px;min-width:42px;flex:0 0 42px;font-size:32px}
-.critique-tile .topic-symbol.icon-slot{width:44px;height:44px;min-width:44px;opacity:1;line-height:1}
-.critique-essay .essay-icon.icon-slot{width:44px;height:44px;min-width:44px;line-height:1}
-.critique-essay#power .essay-icon.icon-slot{width:45px;height:46px}
+/* Original Figma Data Origins slot 44×44 px (cards and essay heading). */
+.critique-tile .topic-symbol.figma-icon{width:44px;height:44px;font-size:0;line-height:0;opacity:1;display:inline-flex;align-items:center;justify-content:center;}
+.critique-essay .essay-icon.figma-icon{width:44px;min-width:44px;height:44px;line-height:0;font-size:0;display:block;}
+.critique-tile .topic-symbol.figma-icon img,.critique-essay .essay-icon.figma-icon img{display:block;width:44px;height:44px;object-fit:contain;max-width:none;}
