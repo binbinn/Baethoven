@@ -41,3 +41,5 @@ jobs:
             git commit -m "Store exact Figma icon PNG assets"
             git push
           fi
+
+# Refresh icon importer trigger
