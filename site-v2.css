@@ -198,3 +198,9 @@
 .research-card-v2:nth-child(3) .card-top .card-symbol {width:42px;height:42px;min-width:42px;flex:0 0 42px;}
 .critique-essay:not(#power) .essay-icon {width:44px;height:44px;min-width:44px;}
 .critique-essay#power .essay-icon {width:45px;height:46px;min-width:45px;}
+
+/* Exact layer measurements from Figma; keep replacement icons at their source dimensions. */
+.research-card-v2 .card-symbol.icon-image{display:block;width:43px;height:43px;max-width:none;object-fit:contain;flex:0 0 43px;}
+.research-card-v2 .card-symbol.icon-image[src$="icon-war.png"]{width:42px;height:42px;flex-basis:42px;}
+.critique-tile .topic-symbol{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;line-height:44px;flex:0 0 44px;}
+.critique-essay .essay-icon{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;line-height:44px;}
