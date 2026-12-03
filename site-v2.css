@@ -318,3 +318,19 @@
 .figma-critique-rebuild #preservation,.figma-critique-rebuild #missing{background:#f8f0ed;box-shadow:0 0 0 100vmax #f8f0ed;clip-path:inset(0 -100vmax);padding:75px 0}
 .figma-critique-rebuild #power{padding-top:65px}
 @media(max-width:700px){.figma-critique-rebuild #data-origins .critique-visual--first{float:none;margin:25px auto}}
+
+/* Final Figma section-band corrections */
+.critique-intro{background:#721919;color:#fff;padding:55px 0 70px}
+.critique-intro .figma-page-intro h1,.critique-intro .figma-page-intro .figma-eyebrow,.critique-intro .critique-deck{color:#fff}
+.critique-intro .figma-page-intro .figma-eyebrow{color:#f8f0ed}
+.figma-critique-rebuild #preservation,.figma-critique-rebuild #missing{background:#f8f0ed;box-shadow:0 0 0 100vmax #f8f0ed;clip-path:inset(0 -100vmax);padding-top:65px;padding-bottom:65px}
+.figma-critique-rebuild #preservation .critique-visual,.figma-critique-rebuild #missing .critique-visual{margin-inline:auto}
+.critique-essay#data-origins .critique-visual--first{width:min(440px,100%);float:right;margin:0 0 20px 36px}
+.critique-essay#data-origins >div:not(.critique-kicker){max-width:100%}
+.critique-essay#data-origins >div:not(.critique-kicker) h2{max-width:700px}
+.critique-essay#data-origins:after{content:'';display:block;clear:both}
+.sources-page .source-overview{background:#f8f0ed;box-shadow:0 0 0 100vmax #f8f0ed;clip-path:inset(0 -100vmax);padding:25px 0;margin-bottom:35px}
+.figma-source-section{background:#f8f0ed;box-shadow:0 0 0 100vmax #f8f0ed;clip-path:inset(0 -100vmax)}
+.figma-source-section:first-of-type{background:white;box-shadow:none}
+.about-new .member-photo{object-position:center;max-width:199px}
+@media(max-width:900px){.critique-essay#data-origins .critique-visual--first{float:none;margin:22px auto;width:min(100%,440px)}}
