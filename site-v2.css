@@ -368,3 +368,12 @@
 .about-new .member-photo--braiden{background-position:-675px -1230px;}
 .about-new .member-photo--yubin{background-position:-1083px -1230px;}
 @media(max-width:580px){.about-new .member-photo--figma{width:163px;height:163px;min-width:163px;min-height:163px;}}
+
+/* Figma Sources: expanded annotation cards rather than closed accordions. */
+#bibliography-section{background:#f8f0ed;box-shadow:0 0 0 100vmax #f8f0ed;clip-path:inset(0 -100vmax)}
+#bibliography-section .bibliography{margin-top:42px}
+#bibliography-section .source-entry{background:#fff;border:0;border-radius:8px;min-height:220px;margin:0 0 38px;padding:34px 32px;box-shadow:0 2px 8px rgba(76,4,5,.035)}
+#bibliography-section .source-entry summary{font:700 18px/28px 'Work Sans',sans-serif;color:#4c0405;list-style:none;cursor:default;padding-right:0}
+#bibliography-section .source-entry summary::after{display:none}
+#bibliography-section .source-entry p{font:400 16px/26px 'Work Sans',sans-serif;color:#222;padding:22px 0 0;margin:0}
+@media(max-width:700px){#bibliography-section .source-entry{padding:24px 20px;min-height:0;margin-bottom:22px}#bibliography-section .source-entry summary{font-size:16px}#bibliography-section .source-entry p{font-size:14px;line-height:1.6}}
