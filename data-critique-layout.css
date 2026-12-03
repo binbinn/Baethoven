@@ -42,9 +42,9 @@
 @media(max-width:620px){.dc-redesign .dc-wrap{width:calc(100% - 36px)}.dc-redesign .dc-hero{padding:48px 0 60px}.dc-redesign .dc-page-title h1{font-size:35px;line-height:1.2}.dc-redesign .dc-upper{font-size:18px;line-height:1.5}.dc-redesign .dc-nav-grid{grid-template-columns:1fr;gap:14px}.dc-redesign .dc-nav-card{min-height:220px}.dc-redesign .dc-chapter{padding:52px 0 64px}.dc-redesign .dc-chapter-heading h2{font-size:27px;line-height:1.35}.dc-redesign .dc-chapter-body p{font-size:15px;line-height:1.65}.dc-redesign .dc-outro{padding:55px 0 70px}}
 @media(prefers-reduced-motion:reduce){.dc-redesign .dc-nav-card,.dc-redesign .dc-button{transition:none}}
 
-/* Focused refinements: lighter opening section and elevated photo alignment */
-.dc-redesign .dc-hero{background:var(--dc-cream);color:var(--dc-wine)}
-.dc-redesign .dc-hero .dc-page-title>p:last-child{color:#222}
+/* Focused refinements: burgundy opening section and elevated photo alignment */
+.dc-redesign .dc-hero{background:#4C0405;color:#fff}
+.dc-redesign .dc-hero .dc-page-title>p:last-child{color:#fff}
 .dc-redesign .dc-hero .dc-nav-card{background:#fff}
 .dc-redesign .dc-origin-columns{grid-template-columns:minmax(0,1fr) minmax(0,320px);column-gap:52px;align-items:start}
 .dc-redesign .dc-origin-copy{min-width:0}
