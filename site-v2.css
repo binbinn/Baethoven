@@ -334,3 +334,17 @@
 .figma-source-section:first-of-type{background:white;box-shadow:none}
 .about-new .member-photo{object-position:center;max-width:199px}
 @media(max-width:900px){.critique-essay#data-origins .critique-visual--first{float:none;margin:22px auto;width:min(100%,440px)}}
+
+/* Figma fidelity corrections: actual color bands and original image placements */
+.critique-intro{background:#721919;color:#fff;padding:42px 0 68px}.critique-intro .figma-page-intro h1,.critique-intro .figma-page-intro .figma-eyebrow,.critique-intro .critique-deck{color:white}
+.critique-intro .figma-page-intro{padding:14px 20px 20px}
+.critique-tile{background:#f8f0ed;color:#4c0405}
+.critique-essay#preservation,.critique-essay#missing{background:#f8f0ed;box-shadow:0 0 0 100vmax #f8f0ed;clip-path:inset(0 -100vmax);padding:85px 0 90px}
+.critique-essay#data-origins{display:grid;grid-template-columns:minmax(0,1fr) 440px;column-gap:50px;align-items:start}
+.critique-essay#data-origins .critique-kicker,.critique-essay#data-origins>.essay-icon,.critique-essay#data-origins>div:not(.critique-kicker){grid-column:1}
+.critique-essay#data-origins .critique-visual--first{grid-column:2;grid-row:1 / span 3;width:440px;height:718px;object-fit:cover;max-width:100%;border-radius:8px}
+.critique-visual{display:block;margin:30px auto 0;width:min(100%,996px);height:auto;object-fit:contain}
+.critique-essay#preservation .critique-visual,.critique-essay#power .critique-visual,.critique-essay#missing .critique-visual{margin:35px auto}
+.critique-essay#power{padding-top:30px}.critique-interlude{margin:65px auto 50px}
+.sources-page .figma-page-intro{background:#f8f0ed;box-shadow:0 0 0 100vmax #f8f0ed;clip-path:inset(0 -100vmax);padding:40px 0}.source-overview{background:#f8f0ed;box-shadow:0 0 0 100vmax #f8f0ed;clip-path:inset(0 -100vmax);padding:30px 0;margin-top:0}.source-overview a{background:#fff}.figma-source-section:nth-of-type(2){background:#f8f0ed;box-shadow:0 0 0 100vmax #f8f0ed;clip-path:inset(0 -100vmax)}
+@media(max-width:850px){.critique-essay#data-origins{display:flex;flex-direction:column}.critique-essay#data-origins .critique-visual--first{width:100%;height:auto;max-height:718px;object-fit:contain}}
