@@ -377,3 +377,54 @@
 #bibliography-section .source-entry summary::after{display:none}
 #bibliography-section .source-entry p{font:400 16px/26px 'Work Sans',sans-serif;color:#222;padding:22px 0 0;margin:0}
 @media(max-width:700px){#bibliography-section .source-entry{padding:24px 20px;min-height:0;margin-bottom:22px}#bibliography-section .source-entry summary{font-size:16px}#bibliography-section .source-entry p{font-size:14px;line-height:1.6}}
+
+/* 2026-12-03 visual QA: full-bleed backgrounds, primary CTA and archival photo quality */
+.research-card-v2{position:relative;padding-bottom:84px!important;}
+.research-explore-btn{position:absolute;right:24px;bottom:22px;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#4c0405;color:#fff;border-radius:18px;padding:9px 18px;font:500 12px/16px 'Work Sans',sans-serif;letter-spacing:.03em;transition:transform .25s ease,background .25s ease}
+.research-card:hover .research-explore-btn{background:#8b2c2a;transform:scale(1.06)}
+.home-history .history-illustrations{position:relative;align-items:start;display:grid;grid-template-columns:1fr 1fr;gap:12px 30px;justify-items:stretch}
+.home-history .history-illustrations figure{width:100%;margin:0;text-align:center}
+.home-history .history-illustrations img{width:100%;height:146px;aspect-ratio:225/146;object-fit:contain;object-position:center}
+.home-history .history-illustrations figcaption{font:500 16px/24px 'Work Sans',sans-serif}
+.mini-timeline{grid-column:1/-1;position:relative;width:min(92%,370px);margin:0 auto;padding:13px 10px 4px}
+.mini-timeline-track{position:absolute;left:50%;top:12px;bottom:12px;width:3px;background:#691d20;transform:translateX(-50%)}
+.mini-event{position:relative;display:grid;grid-template-columns:1fr 30px 1fr;align-items:center;height:55px}
+.mini-event-label{grid-column:2;position:relative;z-index:2;background:#721919;border-radius:3px;color:white;padding:5px 7px;text-align:center;font:600 14px/21px 'Work Sans',sans-serif;min-width:58px;justify-self:center}
+.mini-event:nth-child(odd) .mini-event-tail{grid-column:1;grid-row:1;justify-self:end;transform:translateX(-19px);width:55%;border-top:2px solid #a47372}
+.mini-event:nth-child(even) .mini-event-tail{grid-column:3;grid-row:1;justify-self:start;transform:translateX(19px);width:55%;border-top:2px solid #a47372}
+.mini-event .mini-dot{display:none}
+.narrative-full #composers,.narrative-full #map{position:relative;isolation:isolate;background:transparent!important;box-shadow:none!important;clip-path:none!important}
+.narrative-full #composers::before,.narrative-full #map::before{content:"";position:absolute;inset:0 auto 0 50%;width:100vw;transform:translateX(-50%);background:#f8f0ed;z-index:-1;pointer-events:none}
+.figma-critique-rebuild{padding-top:60px;padding-bottom:0}
+.figma-critique-rebuild .critique-essay{position:relative;display:flex;flex-direction:column;gap:0;padding:70px 0 85px;max-width:1200px;margin:0 auto 25px;background:transparent!important;box-shadow:none!important;clip-path:none!important}
+.figma-critique-rebuild .critique-essay .critique-kicker{order:0}
+.figma-critique-rebuild .critique-essay>.essay-icon{order:0;flex:none}
+.figma-critique-rebuild .critique-essay>div:not(.critique-kicker){order:1;max-width:100%!important;width:100%}
+.figma-critique-rebuild .critique-essay .critique-visual{order:2;float:none!important;display:block;width:min(100%,996px)!important;height:auto!important;max-height:none!important;object-fit:contain!important;margin:35px auto 5px!important;border-radius:5px}
+.figma-critique-rebuild #data-origins{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,440px);gap:15px 45px;align-items:start}
+.figma-critique-rebuild #data-origins>.critique-kicker,.figma-critique-rebuild #data-origins>.essay-icon,.figma-critique-rebuild #data-origins>div:not(.critique-kicker){grid-column:1;max-width:100%;width:100%}
+.figma-critique-rebuild #data-origins>.critique-visual--first{grid-column:2;grid-row:1/span 3;align-self:start;width:100%!important;margin:0 auto!important}
+.figma-critique-rebuild #preservation::before,.figma-critique-rebuild #missing::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);z-index:-1;pointer-events:none}
+.figma-critique-rebuild #preservation::before{background:#f8f0ed}
+.figma-critique-rebuild #missing::before{background:#fff}
+.figma-critique-rebuild #missing{margin-bottom:0;padding-bottom:60px}
+.figma-critique-rebuild #missing,.figma-critique-rebuild #power{background:white!important;box-shadow:none!important}
+.figma-critique-rebuild .critique-interlude{margin:0 auto 45px;max-width:1200px}
+.critique-essays+.figma-closing-section{background:#fff!important;color:#4c0405;margin:0;padding:60px 20px 90px;border:0}
+.critique-essays+.figma-closing-section .figma-eyebrow{color:#721919}
+.sources-page .figma-page-intro{background:#fff!important;box-shadow:none!important;clip-path:none!important;padding:20px 0 35px}
+.sources-page .source-overview{position:relative;isolation:isolate;background:transparent!important;box-shadow:none!important;clip-path:none!important;padding:55px 0;margin-top:0;margin-bottom:20px}
+.sources-page .source-overview::before{content:"";position:absolute;inset:0 auto 0 50%;width:100vw;transform:translateX(-50%);background:#f8f0ed;z-index:-1}
+.sources-page .source-overview a{background:white}
+.sources-page .figma-source-section{position:relative;isolation:isolate;background:transparent!important;box-shadow:none!important;clip-path:none!important}
+.sources-page #data-downloads{background:#fff!important}
+.sources-page #bibliography-section::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:#f8f0ed;z-index:-1}
+.sources-page #media-section{background:#fff!important}
+.sources-page #media-section::before{content:none!important}
+#bibliography-section .source-entry{background:#fff;border:1px solid #eadfdb;margin-bottom:14px;min-height:0!important;padding:20px 26px}
+#bibliography-section .source-entry summary{cursor:pointer!important;padding-right:36px!important;list-style:none}
+#bibliography-section .source-entry summary::after{display:block!important;content:"+";position:absolute;right:0;top:0;font:600 25px/28px 'Work Sans',sans-serif;color:#721919;transform:none}
+#bibliography-section .source-entry[open] summary::after{content:"−";transform:none}
+#bibliography-section .source-entry:not([open]) p{display:none}
+#bibliography-section .source-entry p{margin:0;padding:18px 0 5px}
+@media(max-width:880px){.figma-critique-rebuild #data-origins{display:flex;flex-direction:column}.figma-critique-rebuild #data-origins>.critique-visual--first{width:min(100%,440px)!important;order:2;margin:25px auto!important}.home-history .history-illustrations img{height:auto}.mini-timeline{width:100%}}
