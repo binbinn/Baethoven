@@ -51,3 +51,8 @@
 .dc-redesign .dc-origin-copy h3{max-width:100%;margin:0 0 26px}
 .dc-redesign .dc-origin-columns .dc-section-photo{width:100%;max-width:320px;height:auto;margin:0;align-self:start;justify-self:end}
 @media(max-width:850px){.dc-redesign .dc-origin-columns{grid-template-columns:1fr;gap:26px}.dc-redesign .dc-origin-columns .dc-section-photo{justify-self:center;max-width:320px}}
+
+/* Opening panel hard override, preserve white cards */
+.dc-redesign > .dc-hero{background-color:#4C0405!important;color:#fff!important}
+.dc-redesign > .dc-hero .dc-page-title,.dc-redesign > .dc-hero .dc-page-title h1,.dc-redesign > .dc-hero .dc-page-title p{color:#fff!important}
+.dc-redesign > .dc-hero .dc-nav-card{background-color:#fff!important;color:#4C0405!important}
