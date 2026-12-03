@@ -1,0 +1,43 @@
+
+/* Data Critique redesign, based on the latest 1512px Figma frame.
+   Scoped to .dc-redesign, avoiding legacy conflicting .critique-* styles. */
+.dc-redesign{--dc-red:#721919;--dc-wine:#4c0405;--dc-cream:#f8f0ed;font-family:'Work Sans',Arial,sans-serif;color:#181414;background:white;overflow:clip}
+.dc-redesign *, .dc-redesign *::before,.dc-redesign *::after{box-sizing:border-box}
+.dc-redesign .dc-wrap{width:min(1200px,calc(100% - 48px));margin-inline:auto}
+.dc-redesign .dc-hero{background:var(--dc-red);color:#fff;padding:48px 0 75px}
+.dc-redesign .dc-page-title{text-align:center;margin:0 auto 46px}
+.dc-redesign .dc-upper{font-size:24px;font-weight:400;line-height:32px;letter-spacing:0;margin:0 0 13px}
+.dc-redesign .dc-page-title h1{font-size:48px;line-height:56px;font-weight:700;margin:0 0 15px;color:inherit}
+.dc-redesign .dc-page-title>p:last-child{font-size:16px;line-height:26px;margin:0}
+.dc-redesign .dc-nav-grid{width:min(996px,100%);margin:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.dc-redesign .dc-nav-card{position:relative;display:flex;flex-direction:column;text-align:left;min-height:236px;padding:30px 35px 26px;border-radius:10px;background:var(--dc-cream);color:var(--dc-wine);text-decoration:none;transition:transform .28s ease,box-shadow .28s ease}
+.dc-redesign .dc-nav-card:hover{transform:translateY(-6px) scale(1.015);box-shadow:0 14px 30px #2b000039}
+.dc-redesign .dc-nav-card>img{width:44px;height:44px;object-fit:contain;margin:0 0 16px}
+.dc-redesign .dc-nav-number{position:absolute;right:31px;top:24px;font-size:22px;line-height:28px}
+.dc-redesign .dc-nav-card h2{font-size:24px;font-weight:700;line-height:33px;margin:0 0 8px;color:var(--dc-wine)}
+.dc-redesign .dc-nav-card>p{font-size:16px;line-height:26px;margin:0 0 22px;color:#222}
+.dc-redesign .dc-card-link{align-self:flex-end;margin-top:auto;background:var(--dc-wine);color:white;border-radius:16px;padding:8px 15px;font-size:12px;font-weight:600;line-height:16px}
+.dc-redesign .dc-chapter{background:white;padding:72px 0 88px;scroll-margin-top:94px}
+.dc-redesign .dc-chapter--preservation,.dc-redesign .dc-chapter--missing{background:var(--dc-cream)}
+.dc-redesign .dc-chapter-heading{margin:0 0 35px;max-width:100%}
+.dc-redesign .dc-chapter-heading>img{width:44px;height:44px;object-fit:contain;display:block;margin-bottom:19px}
+.dc-redesign .dc-section-kicker{font-size:22px;line-height:28px;color:var(--dc-red);margin:0 0 16px}
+.dc-redesign .dc-chapter-heading h2{font-size:32px;line-height:40px;font-weight:400;color:var(--dc-wine);margin:0}
+.dc-redesign .dc-chapter-content h3{font-size:28px;line-height:36px;font-weight:700;color:var(--dc-wine);margin:0 0 30px}
+.dc-redesign .dc-chapter-body p{font-size:16px;line-height:26px;margin:0 0 21px;white-space:normal}
+.dc-redesign .dc-chapter-body p:last-child{margin-bottom:0}
+.dc-redesign .dc-section-photo{display:block;width:min(792px,100%);height:auto;max-height:none;object-fit:contain;margin:35px auto 42px}
+.dc-redesign .dc-origin-columns{display:grid;grid-template-columns:minmax(0,668px) minmax(0,440px);gap:63px;align-items:start}
+.dc-redesign .dc-chapter--data-origins .dc-chapter-content h3{max-width:692px}
+.dc-redesign .dc-origin-columns .dc-section-photo{width:100%;height:auto;max-width:440px;margin:0;object-fit:contain;justify-self:end}
+.dc-redesign .dc-transition{text-align:center;background:var(--dc-red);color:white;padding:52px 0 62px}
+.dc-redesign .dc-transition h2{font-size:40px;line-height:48px;font-weight:700;margin:12px 0 0;color:white}
+.dc-redesign .dc-outro{text-align:center;background:white;color:var(--dc-wine);padding:64px 0 86px}
+.dc-redesign .dc-outro .dc-upper{color:var(--dc-red)}
+.dc-redesign .dc-outro h2{font-size:32px;font-weight:700;line-height:40px;margin:0 0 16px}
+.dc-redesign .dc-outro p:not(.dc-upper){font-size:16px;line-height:26px;margin:0 0 30px}
+.dc-redesign .dc-button{display:inline-block;background:var(--dc-wine);color:#fff;text-decoration:none;font-size:16px;line-height:24px;padding:13px 23px;border-radius:6px;transition:transform .25s,background .25s}
+.dc-redesign .dc-button:hover{transform:scale(1.045);background:#842629}
+@media(max-width:850px){.dc-redesign .dc-origin-columns{grid-template-columns:1fr;gap:28px}.dc-redesign .dc-origin-columns .dc-section-photo{justify-self:center;width:min(440px,100%)}.dc-redesign .dc-chapter-content h3{font-size:24px;line-height:1.4}.dc-redesign .dc-transition h2{font-size:30px;line-height:1.25}}
+@media(max-width:620px){.dc-redesign .dc-wrap{width:calc(100% - 36px)}.dc-redesign .dc-hero{padding:48px 0 60px}.dc-redesign .dc-page-title h1{font-size:35px;line-height:1.2}.dc-redesign .dc-upper{font-size:18px;line-height:1.5}.dc-redesign .dc-nav-grid{grid-template-columns:1fr;gap:14px}.dc-redesign .dc-nav-card{min-height:220px}.dc-redesign .dc-chapter{padding:52px 0 64px}.dc-redesign .dc-chapter-heading h2{font-size:27px;line-height:1.35}.dc-redesign .dc-chapter-body p{font-size:15px;line-height:1.65}.dc-redesign .dc-outro{padding:55px 0 70px}}
+@media(prefers-reduced-motion:reduce){.dc-redesign .dc-nav-card,.dc-redesign .dc-button{transition:none}}
