@@ -209,3 +209,16 @@
 .critique-tile .topic-symbol.figma-icon{width:44px;height:44px;font-size:0;line-height:0;opacity:1;display:inline-flex;align-items:center;justify-content:center;}
 .critique-essay .essay-icon.figma-icon{width:44px;min-width:44px;height:44px;line-height:0;font-size:0;display:block;}
 .critique-tile .topic-symbol.figma-icon img,.critique-essay .essay-icon.figma-icon img{display:block;width:44px;height:44px;object-fit:contain;max-width:none;}
+
+/* Figma-preserving interaction additions, Dec 2026 */
+.interactive-embed--composers{width:100%;height:1100px;max-width:100%;overflow:hidden;}
+.interactive-embed--composers iframe{display:block;width:100%;height:1100px;border:0;}
+.interactive-embed--tableau iframe,.interactive-embed--map iframe{display:block;width:100%;border:0;}
+@media(max-width:640px){.interactive-embed--composers,.interactive-embed--composers iframe{height:1100px;}}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+.site-brand,.main-nav a,.footer-links a,.dataset-links a,.embed-caption a,.back-top,.nav-toggle,.tile-cta,.research-card,.critique-tile,.source-entry summary,.bibliography a{transition:transform .25s ease,box-shadow .25s ease,color .25s ease,opacity .25s ease;}
+.site-brand:hover,.main-nav a:hover,.footer-links a:hover,.dataset-links a:hover,.embed-caption a:hover,.back-top:hover,.nav-toggle:hover,.bibliography a:hover{transform:scale(1.045);}
+.research-card:hover,.critique-tile:hover{transform:translateY(-5px) scale(1.025);}
+.source-entry summary:hover{transform:scale(1.012);transform-origin:left center;}
+}
+@media(prefers-reduced-motion:reduce){.reveal,.timeline-row{transition:none!important;animation:none!important;}}
