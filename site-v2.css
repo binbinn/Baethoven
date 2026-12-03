@@ -294,3 +294,6 @@
 
 /* Figma Data Origins illustration placement */
 .critique-figma-photo{display:block;max-width:100%;height:auto;object-fit:contain;border-radius:8px;margin:26px auto 32px}.critique-figma-photo--origins{width:440px;float:right;margin:0 0 32px 44px}.critique-essay#data-origins::after{content:"";display:block;clear:both}@media(max-width:780px){.critique-figma-photo--origins{float:none;width:100%;max-width:440px;margin:0 auto 25px}}
+
+/* Figma exact graphic geometry */
+.critique-visual{display:block;max-width:100%;height:auto;margin:35px auto 35px;object-fit:contain}.critique-visual--first{max-width:440px}.figma-critique-rebuild .critique-essay#data-origins{min-height:700px}.figma-critique-rebuild .critique-essay#data-origins .critique-visual--first{margin-left:auto;margin-right:0}.figma-critique-rebuild .critique-essay#data-origins>div:not(.critique-kicker){max-width:calc(100% - 475px)}@media(max-width:900px){.figma-critique-rebuild .critique-essay#data-origins>div:not(.critique-kicker){max-width:100%}.figma-critique-rebuild .critique-essay#data-origins .critique-visual--first{margin-inline:auto}}
