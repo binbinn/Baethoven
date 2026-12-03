@@ -351,3 +351,10 @@
 
 /* Original Figma critique images and alternating section backgrounds */
 .critique-visual-figure{margin:38px auto 0;width:min(100%,996px)}.critique-visual{display:block;width:100%;height:auto;object-fit:contain}.critique-visual--first{width:min(100%,440px);margin:30px auto 0}.figma-critique-rebuild .critique-essay{padding:55px 0 75px}.figma-critique-rebuild #preservation,.figma-critique-rebuild #missing{background:#f8f0ed;box-shadow:0 0 0 100vmax #f8f0ed;clip-path:inset(0 -100vmax)}.figma-critique-rebuild #power{background:white}.figma-critique-rebuild .critique-interlude{margin:0 auto 60px;border-radius:0}
+
+/* Figma card correction and headshot fallbacks */
+.questions{background:#721919}.research-card-v2 .card-top{display:flex;align-items:flex-start;justify-content:space-between}.research-card-v2 .card-label{font-size:12px}.research-card-v2 .card-label b{font-size:16px}
+.member-photo-frame{width:199px;height:199px;flex:none;position:relative;border-radius:50%;overflow:hidden;background:#f8f0ed;margin:0 auto 32px;display:grid;place-items:center}.member-photo-frame>.member-photo{position:absolute;inset:0;width:100%;height:100%;border-radius:50%;object-fit:cover;z-index:1;margin:0;background:transparent}.member-photo-fallback{font:700 56px/1 'Work Sans',sans-serif;color:#721919;letter-spacing:.03em}
+.member:hover .member-photo-frame{transform:translateY(-6px);transition:transform .25s}.member-music strong em{font-style:italic}
+.source-entry{background:#fff;margin-bottom:24px;border:1px solid #e7dbd8;border-radius:8px;padding:30px 35px}.source-entry summary{font-size:16px;line-height:1.55}.source-entry p{font-size:16px;line-height:26px;padding:22px 0 0;color:#252020}.source-entry[open] summary:after{transform:rotate(180deg)}
+@media(max-width:560px){.member-photo-frame{width:170px;height:170px}.source-entry{padding:20px 17px}.source-entry p{font-size:14px}}
