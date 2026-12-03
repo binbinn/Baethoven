@@ -309,3 +309,12 @@
 .critique-visual--first{width:min(440px,100%);float:right;margin:0 0 30px 35px}
 .figma-critique-rebuild .critique-essay::after{content:'';display:block;clear:both}
 @media(max-width:750px){.critique-visual--first{float:none;margin:20px auto;width:min(100%,440px)}}
+
+/* Exact Figma critique visual positioning */
+.figma-critique-rebuild .critique-essay{margin-bottom:90px;scroll-margin-top:105px;}
+.figma-critique-rebuild .critique-essay .critique-visual{display:block;width:min(100%,996px);height:auto;object-fit:contain;margin:36px auto 40px;border-radius:4px}
+.figma-critique-rebuild #data-origins .critique-visual--first{width:min(100%,440px);float:right;margin:0 0 30px 35px}
+.figma-critique-rebuild #data-origins::after{content:"";display:block;clear:both}
+.figma-critique-rebuild #preservation,.figma-critique-rebuild #missing{background:#f8f0ed;box-shadow:0 0 0 100vmax #f8f0ed;clip-path:inset(0 -100vmax);padding:75px 0}
+.figma-critique-rebuild #power{padding-top:65px}
+@media(max-width:700px){.figma-critique-rebuild #data-origins .critique-visual--first{float:none;margin:25px auto}}
