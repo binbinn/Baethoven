@@ -441,3 +441,6 @@
 .about-new a.member-social:hover{transform:scale(1.13);opacity:.88}
 .about-new a.member-social:focus-visible{outline:2px solid #fff;outline-offset:5px;border-radius:3px}
 @media(prefers-reduced-motion:reduce){.about-new a.member-social{transition:none}}
+
+/* About: headshots are not interactive. Keep photos visually static. */
+.about-new .member-photo,.about-new .member-photo--figma,.about-new .member-photo-frame,.about-new .member:hover .member-photo,.about-new .member:hover .member-photo--figma,.about-new .member:hover .member-photo-frame{transform:none!important;box-shadow:none!important;transition:none!important;cursor:default}
