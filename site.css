@@ -66,7 +66,9 @@
 }
 .back-top.back-top-enhanced .back-top-label{opacity:1;transform:translateY(0) scale(1)}
 .back-top.back-top-enhanced .back-top-note{opacity:0;transform:translateY(9px) rotate(-15deg) scale(.65)}
-.back-top.back-top-enhanced .back-top-note svg{width:24px;height:24px;display:block;overflow:visible}
+.back-top.back-top-enhanced .back-top-note{position:absolute;inset:0;display:grid;place-items:center}
+/* Center the visible note artwork, not just its asymmetric SVG viewBox. */
+.back-top.back-top-enhanced .back-top-note svg{width:24px;height:24px;display:block;overflow:visible;transform:translate(-.5px,1.25px);margin:0}
 .back-top.back-top-enhanced.is-note{width:48px}
 .back-top.back-top-enhanced.is-note .back-top-label{opacity:0;transform:translateY(-9px) scale(.75)}
 .back-top.back-top-enhanced.is-note .back-top-note{opacity:1;transform:translateY(0) rotate(0) scale(1)}
