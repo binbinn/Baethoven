@@ -25,7 +25,8 @@ body.about-page .dh-step:before{background:#721919;opacity:.15}
 body.about-page.about-motion .ab-managed{opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
 body.about-page.about-motion .ab-pending:not(.ab-played):not(:focus-within){opacity:0}
 body.about-page.about-motion .ab-played.ab-opening{animation:ab-opening .75s var(--ab-delay,0ms) both}
-body.about-page.about-motion .ab-played.ab-rise{animation:ab-rise .7s var(--ab-delay,0ms) both}
+body.about-page.about-motion .ab-played.ab-rise{animation:ab-rise .7s var(--ab-delay,0ms) backwards}
+body.about-page.about-motion .ab-played.member-social:focus-visible{animation:none;opacity:1}
 body.about-page.about-motion .ab-played.ab-portrait{animation:ab-portrait .85s var(--ab-delay,0ms) both}
 body.about-page.about-motion .ab-played.ab-side{animation:ab-side .65s var(--ab-delay,0ms) both}
 body.about-page.about-motion .ab-played.ab-marker{animation:ab-marker .55s both}
@@ -125,8 +126,9 @@ I am passionate about the humanities and arts, particularly fields of literature
   addEventListener('scroll',queue,{passive:true});addEventListener('resize',queue);queue();
   /* Keyboard navigation must never wait for an entrance animation. */
   document.addEventListener('focusin',function(e){
-    var member=e.target.closest('.member,.dh-step,.figma-closing-section');
+    var member=e.target.closest('.member,.dh-step,.figma-closing-section .v2-container');
     if(member&&groups.has(member)){play(member);observer.unobserve(member);}
+    if(e.target.classList.contains('ab-played'))e.target.style.animation='none';
   });
   function stop(){if(!reduced.matches)return;observer.disconnect();groups.forEach(function(items){items.forEach(function(el){el.classList.remove('ab-pending');el.classList.add('ab-played');});});groups.clear();body.classList.remove('about-motion');}
   if(reduced.addEventListener)reduced.addEventListener('change',stop);else if(reduced.addListener)reduced.addListener(stop);
