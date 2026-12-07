@@ -42,6 +42,39 @@
  .narrative-full .narrative-overture p:last-child{animation:ny-overture-text .8s .65s ease-out both}
  @keyframes ny-overture-text{from{opacity:0;transform:translateY(14px);filter:blur(3px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
 }
+</style>
+<style id="narrative-index-motion">
+/* Narrative index only: existing navigation, question and three chapter cards. */
+@keyframes ni-rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes ni-question{from{opacity:0;clip-path:inset(0 0 100% 0);transform:translateY(8px)}to{opacity:1;clip-path:inset(0);transform:translateY(0)}}
+@keyframes ni-balance{0%,100%{transform:rotate(0)}30%{transform:rotate(-10deg)}70%{transform:rotate(8deg)}}
+@keyframes ni-tempo{0%,100%{transform:translateY(0)}25%,65%{transform:translateY(-4px)}45%,85%{transform:translateY(1px)}}
+@keyframes ni-globe{from{clip-path:circle(0% at 50% 50%);transform:rotate(-16deg)}to{clip-path:circle(75% at 50% 50%);transform:rotate(0)}}
+@keyframes ni-line{from{clip-path:inset(0 50% 0 50%);opacity:0}to{clip-path:inset(0);opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+ .narrative-full.ni-enabled .ni-pending:not(:focus-within){opacity:0}
+ .narrative-full.ni-enabled .ni-played.ni-rise{animation:ni-rise .7s var(--ni-delay,0ms) cubic-bezier(.2,.8,.2,1) backwards}
+ .narrative-full.ni-enabled .ni-played.ni-question{animation:ni-question .9s var(--ni-delay,0ms) cubic-bezier(.2,.8,.2,1) backwards}
+ .narrative-full.ni-enabled .chapter-nav.ni-played{animation:ni-rise .55s backwards}
+ .narrative-full.ni-enabled .chapter-card.ni-played{animation:ni-rise .7s var(--ni-delay,0ms) backwards}
+ .narrative-full.ni-enabled .chapter-card.ni-played:nth-child(1) img{animation:ni-balance 1.05s calc(var(--ni-delay,0ms) + 180ms) backwards}
+ .narrative-full.ni-enabled .chapter-card.ni-played:nth-child(2) img{animation:ni-tempo 1.15s calc(var(--ni-delay,0ms) + 180ms) backwards}
+ .narrative-full.ni-enabled .chapter-card.ni-played:nth-child(3) img{animation:ni-globe 1s calc(var(--ni-delay,0ms) + 180ms) backwards}
+ .narrative-full.ni-enabled .chapter-card.ni-played small{animation:ni-line .65s calc(var(--ni-delay,0ms) + 320ms) backwards}
+ .narrative-full.ni-enabled .chapter-card:focus-visible{animation:none;opacity:1;transform:translateY(-4px)}
+ .narrative-full.ni-enabled .chapter-nav:focus-within,.narrative-full.ni-enabled .chapter-nav a:focus-visible{animation:none;opacity:1}
+ .narrative-full.ni-enabled .chapter-nav a:focus-visible{text-decoration:underline;text-underline-offset:5px}
+}
+@media(prefers-reduced-motion:no-preference) and (hover:hover) and (pointer:fine){
+ .narrative-full.ni-enabled .chapter-card:hover{transform:translateY(-5px);box-shadow:0 12px 26px #4c040527}
+ .narrative-full.ni-enabled .chapter-nav a:hover{text-decoration:underline;text-underline-offset:5px}
+ .narrative-full.ni-enabled .chapter-card.ni-replay:nth-child(1) img{animation:ni-balance 1.05s both}
+ .narrative-full.ni-enabled .chapter-card.ni-replay:nth-child(2) img{animation:ni-tempo 1.15s both}
+ .narrative-full.ni-enabled .chapter-card.ni-replay:nth-child(3) img{animation:ni-globe 1s both}
+}
+@media(prefers-reduced-motion:reduce){
+ .narrative-full .chapter-nav,.narrative-full .chapter-nav a,.narrative-full .research-lead,.narrative-full .chapter-card,.narrative-full .chapter-card img,.narrative-full .chapter-card small,.narrative-full .ni-pending,.narrative-full .ni-played{animation:none!important;transition:none!important;opacity:1!important;transform:none!important;clip-path:none!important}
+}
 </style></head><body><a class="skip-link" href="#main-content">Skip to content</a><header class="site-header"><div class="header-inner"><a class="site-brand" href="index.html" aria-label="Baethoven homepage"><img class="brand-avatar" src="assets/logo-portrait.png" alt=""><img class="brand-name" src="assets/logo-wordmark.png" alt="Baethoven"></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-navigation">☰ <span class="sr-only">Menu</span></button><nav id="main-navigation" class="main-nav" aria-label="Main navigation"><a href="narrative.html" aria-current="page">NARRATIVE</a><a href="timeline.html">TIMELINE</a><a href="data-critique.html">DATA CRITIQUE</a><a href="source.html">SOURCE</a><a href="about.html">ABOUT</a></nav></div></header><div class="header-offset" id="page-top"></div><main id="main-content"><div class="v2-container narrative-full"><div class="figma-page-intro narrative-overture"><p class="figma-eyebrow">OUR RESEARCH FINDINGS</p><h1>The Narrative</h1><p>Exploring representation, music influence, and national identity through the New York Philharmonic’s performance history.</p></div><nav class="chapter-nav reveal" aria-label="Explore by chapter"><span>EXPLORE BY CHAPTER</span><a href="#gender">01 Gender</a><a href="#composers">02 Composers</a><a href="#national-identity">03 National Identity</a><a href="#map">04 Map</a></nav><div class="research-lead reveal"><p class="figma-eyebrow">MAIN RESEARCH QUESTION</p><h2>Who had the New York Philharmonic made room for?</h2></div><div class="chapter-cards"><a class="chapter-card reveal" href="#gender"><span>CHAPTER 01</span><img src="assets/figma-gender.svg" width="43" height="43" alt=""><strong>Gender Representation</strong><small>Gender Graph</small></a><a class="chapter-card reveal" href="#composers"><span>CHAPTER 02</span><img src="assets/figma-composers.svg" width="43" height="43" alt=""><strong>Composers &amp; Influence</strong><small>Composer Frequency Graph</small></a><a class="chapter-card reveal" href="#national-identity"><span>CHAPTER 03</span><img src="assets/figma-war.svg" width="42" height="42" alt=""><strong>War &amp; National Identity</strong><small>German Music Graph</small></a></div><section id="gender" class="v2-story"><div class="chapter-label">CHAPTER 01</div><h2 class="chapter-section-title"><img src="assets/figma-gender.svg" width="43" height="43" alt="">Gender Representation</h2><h3 class="chapter-question">How has the representation of female composers in the New York Philharmonic’s performances changed over time?</h3><figure class="viz-figure viz-figure--embedded" aria-label="Interactive chart of women composers by decade">
   <div class="interactive-embed interactive-embed--tableau">
     <iframe title="Women Composers by Decade — Interactive Tableau Chart" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://public.tableau.com/views/WomenComposersNYPhilharmonic/WomenComposersbyDecade?:showVizHome=no&amp;:embed=true" width="800" height="600" loading="lazy" allowfullscreen="true"></iframe>
@@ -84,5 +117,65 @@ Divided by the various counties within the US, the user is able to examine the p
  root.querySelectorAll('.v2-story .chapter-label').forEach(function(el){opening.observe(el);});
  var spotlight=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(!entry.isIntersecting)return;spotlight.unobserve(entry.target);var figure=entry.target;figure.classList.add('spotlight-playing');figure.addEventListener('animationend',function(e){if(e.animationName==='ny-curtain')figure.classList.remove('spotlight-playing');});});},{threshold:0,rootMargin:'0px 0px -15% 0px'});
  root.querySelectorAll('.viz-figure--embedded').forEach(function(el){spotlight.observe(el);});
+})();
+</script>
+<script id="narrative-index-script">
+(function(){
+ var root=document.querySelector('.narrative-full'),reduced=matchMedia('(prefers-reduced-motion: reduce)');
+ if(!root||reduced.matches||!('IntersectionObserver' in window))return;
+ var groups=new Map(),managed=[];
+ function prepare(el,type,delay){
+   if(!el)return;
+   el.classList.remove('reveal');
+   el.classList.add('ni-pending',type);
+   el.style.setProperty('--ni-delay',delay+'ms');
+   managed.push(el);
+ }
+ function register(trigger,items){if(trigger&&items.length)groups.set(trigger,items);}
+ function play(trigger){
+   (groups.get(trigger)||[]).forEach(function(el){el.classList.remove('ni-pending');el.classList.add('ni-played');});
+   groups.delete(trigger);
+ }
+ var nav=root.querySelector('.chapter-nav');
+ if(nav){
+   prepare(nav,'ni-nav',0);
+   var items=Array.from(nav.children);
+   items.forEach(function(el,i){prepare(el,'ni-rise',90+i*75);});
+   register(nav,[nav].concat(items));
+ }
+ var lead=root.querySelector('.research-lead');
+ if(lead){
+   lead.classList.remove('reveal');
+   var title=lead.querySelector('h2'),label=lead.querySelector('.figma-eyebrow');
+   if(label)prepare(label,'ni-rise',0);
+   if(title)prepare(title,'ni-question',150);
+   register(lead,[label,title].filter(Boolean));
+ }
+ var grid=root.querySelector('.chapter-cards');
+ var cols=grid?Math.max(1,getComputedStyle(grid).gridTemplateColumns.trim().split(/\s+/).length):1;
+ root.querySelectorAll('.chapter-cards .chapter-card').forEach(function(card,i){
+   prepare(card,'ni-card',(i%cols)*140);
+   register(card,[card]);
+   card.addEventListener('pointerenter',function(e){
+     if(reduced.matches||e.pointerType==='touch'||!card.classList.contains('ni-played'))return;
+     card.classList.remove('ni-replay');void card.offsetWidth;card.classList.add('ni-replay');
+   });
+ });
+ root.classList.add('ni-enabled');
+ var observer=new IntersectionObserver(function(entries){
+   entries.forEach(function(e){if(e.isIntersecting){play(e.target);observer.unobserve(e.target);}});
+ },{threshold:0,rootMargin:'0px 0px -6% 0px'});
+ groups.forEach(function(items,trigger){observer.observe(trigger);});
+ root.addEventListener('focusin',function(e){
+   var trigger=e.target.closest('.chapter-nav,.chapter-card');
+   if(trigger&&groups.has(trigger)){play(trigger);observer.unobserve(trigger);}
+ });
+ function stop(){
+   if(!reduced.matches)return;
+   observer.disconnect();
+   managed.forEach(function(el){el.classList.remove('ni-pending','ni-played','ni-replay');});
+   groups.clear();root.classList.remove('ni-enabled');
+ }
+ if(reduced.addEventListener)reduced.addEventListener('change',stop);else if(reduced.addListener)reduced.addListener(stop);
 })();
 </script></body></html>
