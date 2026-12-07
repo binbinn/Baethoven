@@ -54,7 +54,7 @@
 
 /* Shared back-to-top: floating label morphs into a musical note on scroll. */
 .back-top.back-top-enhanced{
-  display:grid;place-items:center;overflow:hidden;isolation:isolate;
+  display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);place-items:center;overflow:hidden;isolation:isolate;
   width:var(--bt-label-width,112px);height:48px;min-width:48px;min-height:48px;
   padding:0;white-space:nowrap;
   transition:width .42s cubic-bezier(.22,.8,.22,1),background-color .25s ease,box-shadow .25s ease,transform .25s ease;
