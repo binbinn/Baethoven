@@ -56,3 +56,63 @@
 .dc-redesign > .dc-hero{background-color:#4C0405!important;color:#fff!important}
 .dc-redesign > .dc-hero .dc-page-title,.dc-redesign > .dc-hero .dc-page-title h1,.dc-redesign > .dc-hero .dc-page-title p{color:#fff!important}
 .dc-redesign > .dc-hero .dc-nav-card{background-color:#fff!important;color:#4C0405!important}
+
+/* Figma 4206:1791 — 1512px reference; responsive flow below desktop. */
+.dc-redesign{color:#000}
+.dc-redesign .dc-hero{padding:52px 0 54px}
+.dc-redesign .dc-page-title{margin:0 auto 28px}
+.dc-redesign .dc-upper{font:400 16px/26px 'Work Sans',sans-serif;margin:0 0 13px}
+.dc-redesign .dc-page-title h1{font-size:40px;line-height:48px;margin:0 0 12px}
+.dc-redesign .dc-page-title>p:last-child{margin:0}
+.dc-redesign .dc-nav-grid{width:min(1008px,100%);gap:19px 24px}
+.dc-redesign > .dc-hero .dc-nav-card{background-color:#f8f0ed!important;min-height:201px;padding:36px 39px 25px}
+.dc-redesign .dc-nav-card>img{width:34px;height:34px;margin:0 0 19px}
+.dc-redesign .dc-nav-number{top:30px;right:38px}
+.dc-redesign .dc-nav-card h2{line-height:32px;margin:0}
+.dc-redesign .dc-nav-card>p{margin:0;color:#000}
+.dc-redesign .dc-card-link{padding:8px 12px;font-weight:500;letter-spacing:.6px;line-height:16px}
+.dc-redesign .dc-chapter{padding:44px 0 40px}
+.dc-redesign .dc-chapter-heading{margin:0 0 25px}
+.dc-redesign .dc-chapter-heading>img{width:34px;height:34px;margin:0 0 2px}
+.dc-redesign .dc-section-kicker{font-size:16px;line-height:26px;margin:0 0 10px}
+.dc-redesign .dc-chapter-heading h2{font-size:24px;line-height:32px;padding-bottom:10px;border-bottom:1px solid #72191940}
+.dc-redesign .dc-chapter-content h3{font-size:28px;line-height:36px;margin:0 0 26px}
+.dc-redesign .dc-chapter-body{max-width:996px;margin-inline:auto}
+.dc-redesign .dc-chapter-body p{margin:0;color:#000}
+.dc-redesign .dc-section-photo{width:min(588px,100%);aspect-ratio:588/391;height:auto;object-fit:cover;margin:26px auto 39px;border-radius:0}
+.dc-redesign #power .dc-section-photo{aspect-ratio:588/388}
+.dc-redesign #missing .dc-section-photo{aspect-ratio:588/392}
+.dc-redesign .dc-transition{padding:46px 0 39px;background:#721919}
+.dc-redesign .dc-transition .dc-upper{margin:0 0 8px;color:#f8f0ed}
+.dc-redesign .dc-transition h2{font-style:italic;margin:0}
+.dc-redesign .dc-outro{padding:79px 0 66px}
+.dc-redesign .dc-outro h2{font-weight:400;margin:0 0 13px}
+.dc-redesign .dc-outro .dc-upper{margin:0 0 19px}
+.dc-redesign .dc-outro p:not(.dc-upper){margin:0 0 48px;color:#000}
+.dc-redesign .dc-button{padding:16px 20px;border-radius:16px;font-weight:500;letter-spacing:.2px}
+@media(min-width:1051px){
+.dc-redesign #data-origins{padding:20px 0 27px}
+.dc-redesign #data-origins>.dc-wrap{position:relative;min-height:718px;padding-top:53px}
+.dc-redesign #data-origins .dc-chapter-heading{width:min(573px,48%);margin-bottom:22px}
+.dc-redesign #data-origins .dc-origin-columns{display:block;width:56%}
+.dc-redesign #data-origins .dc-origin-copy h3{width:calc(100% + 24px);max-width:692px;margin-bottom:20px}
+.dc-redesign #data-origins .dc-origin-columns .dc-section-photo{position:absolute;top:0;right:29px;width:min(440px,38%);max-width:440px;height:auto;aspect-ratio:440/718;object-fit:cover;margin:0}
+.dc-redesign #preservation{min-height:1008px}
+.dc-redesign #power{min-height:1011px}
+.dc-redesign #missing{min-height:1501px}
+}
+@media(max-width:1050px){
+.dc-redesign #data-origins .dc-origin-columns{grid-template-columns:1fr;gap:28px}
+.dc-redesign #data-origins .dc-origin-columns .dc-section-photo{width:min(440px,100%);max-width:440px;justify-self:center;aspect-ratio:auto;object-fit:contain}
+}
+@media(max-width:620px){
+.dc-redesign .dc-hero{padding:40px 0 48px}
+.dc-redesign .dc-page-title h1{font-size:35px;line-height:42px}
+.dc-redesign > .dc-hero .dc-nav-card{padding:28px 26px 22px;min-height:190px}
+.dc-redesign .dc-nav-number{right:26px;top:25px}
+.dc-redesign .dc-chapter{padding:40px 0}
+.dc-redesign .dc-chapter-content h3{font-size:24px;line-height:32px}
+.dc-redesign .dc-chapter-body p{font-size:16px;line-height:26px}
+.dc-redesign .dc-transition h2{font-size:29px;line-height:38px}
+.dc-redesign .dc-outro{padding:55px 0 60px}
+}
