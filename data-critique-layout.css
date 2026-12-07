@@ -116,3 +116,15 @@
 .dc-redesign .dc-transition h2{font-size:29px;line-height:38px}
 .dc-redesign .dc-outro{padding:55px 0 60px}
 }
+
+/* Latest Figma card spacing: title 9px higher, CTA retained with bottom inset. */
+.dc-redesign > .dc-hero .dc-nav-card{min-height:201px;padding:37px 39px 20px}
+.dc-redesign .dc-nav-card>img{margin-bottom:10px}
+.dc-redesign .dc-nav-card h2{margin:0;line-height:30px}
+.dc-redesign .dc-nav-card>p{margin:0 0 5px;line-height:26px}
+.dc-redesign .dc-card-link{margin-top:auto;flex-shrink:0;padding:6px 12px;line-height:16px}
+.dc-redesign .dc-nav-grid{gap:22px 24px}
+@media(max-width:620px){
+.dc-redesign > .dc-hero .dc-nav-card{min-height:190px;padding:28px 26px 20px}
+.dc-redesign .dc-nav-grid{gap:14px}
+}
