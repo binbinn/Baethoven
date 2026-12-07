@@ -1,5 +1,152 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="UCLA Digital Humanities 101 project exploring the New York Philharmonic performance archive."><meta name="theme-color" content="#4c0405"><title>Home | Baethoven · NY Philharmonic</title><link rel="stylesheet" href="site.css"><script defer src="site.js"></script><link rel="stylesheet" href="site-v2.css?v=20261203-history-image"></head><body><a class="skip-link" href="#main-content">Skip to content</a><header class="site-header"><div class="header-inner"><a class="site-brand" href="index.html" aria-label="Baethoven homepage"><img class="brand-avatar" src="assets/logo-portrait.png" alt=""><img class="brand-name" src="assets/logo-wordmark.png" alt="Baethoven"></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-navigation">☰ <span class="sr-only">Menu</span></button><nav id="main-navigation" class="main-nav" aria-label="Main navigation"><a href="narrative.html">NARRATIVE</a><a href="timeline.html">TIMELINE</a><a href="data-critique.html">DATA CRITIQUE</a><a href="source.html">SOURCE</a><a href="about.html">ABOUT</a></nav></div></header><div class="header-offset" id="page-top"></div><main id="main-content">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="UCLA Digital Humanities 101 project exploring the New York Philharmonic performance archive."><meta name="theme-color" content="#4c0405"><title>Home | Baethoven · NY Philharmonic</title><link rel="stylesheet" href="site.css"><script defer src="site.js"></script><link rel="stylesheet" href="site-v2.css?v=20261203-history-image">
+<style id="main-overture-motion">
+/* Main page only. Existing geometry, assets and content are unchanged. */
+@keyframes hm-rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes hm-title{from{opacity:0;clip-path:inset(100% 0 0);transform:translateY(12px)}to{opacity:1;clip-path:inset(0);transform:translateY(0)}}
+@keyframes hm-archive{from{clip-path:inset(2% 100% 2% 2%);transform:scale(1.035)}to{clip-path:inset(0);transform:scale(1)}}
+@keyframes hm-question{from{opacity:0;clip-path:inset(0 0 100%);transform:translateY(8px)}to{opacity:1;clip-path:inset(0);transform:translateY(0)}}
+@keyframes hm-rule{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes hm-balance{0%,100%{transform:rotate(0)}30%{transform:rotate(-10deg)}70%{transform:rotate(8deg)}}
+@keyframes hm-tempo{0%,100%{transform:translateY(0)}25%,65%{transform:translateY(-4px)}45%,85%{transform:translateY(1px)}}
+@keyframes hm-world{from{clip-path:circle(0% at 50% 50%);transform:rotate(-16deg)}to{clip-path:circle(75% at 50% 50%);transform:rotate(0)}}
+@keyframes hm-history-copy{from{opacity:0;transform:translateX(-12px)}to{opacity:1;transform:translateX(0)}}
+@keyframes hm-history-image{from{clip-path:inset(0 0 100%);transform:translateY(8px)}to{clip-path:inset(0);transform:translateY(0)}}
+@media(prefers-reduced-motion:no-preference){
+body.hm-motion .hm-pending:not(:focus-within){opacity:0}
+body.hm-motion .hm-played.hm-rise{animation:hm-rise .75s var(--hm-delay,0ms) backwards}
+body.hm-motion .hm-played.hm-title{animation:hm-title .95s var(--hm-delay,0ms) backwards}
+body.hm-motion .hm-played.hm-archive{animation:hm-archive 1.25s var(--hm-delay,0ms) cubic-bezier(.2,.7,.2,1) backwards}
+body.hm-motion .hm-played.hm-question{animation:hm-question .95s var(--hm-delay,0ms) backwards}
+body.hm-motion .eyebrow-rule.hm-played:before{transform-origin:right center;animation:hm-rule .8s backwards}
+body.hm-motion .eyebrow-rule.hm-played:after{transform-origin:left center;animation:hm-rule .8s backwards}
+body.hm-motion .hero .hero-copy{transform:translateY(var(--hm-copy-y,0px));opacity:var(--hm-copy-opacity,1)}
+body.hm-motion .hero .hero-video,body.hm-motion .hero img.hero-bg{transform:translateY(var(--hm-media-y,0px)) scale(var(--hm-media-scale,1))}
+body.hm-motion .intro-quote strong,body.hm-motion .intro-quote em{opacity:var(--hm-word-opacity,1);text-shadow:0 0 var(--hm-word-glow,0px) currentColor}
+body.hm-motion .research-card-v2.hm-played{animation:hm-rise .8s var(--hm-delay,0ms) backwards}
+body.hm-motion .research-card-v2.hm-played:nth-child(1) .card-symbol{animation:hm-balance 1.15s calc(var(--hm-delay,0ms) + 160ms) backwards}
+body.hm-motion .research-card-v2.hm-played:nth-child(2) .card-symbol{animation:hm-tempo 1.2s calc(var(--hm-delay,0ms) + 160ms) backwards}
+body.hm-motion .research-card-v2.hm-played:nth-child(3) .card-symbol{animation:hm-world 1.05s calc(var(--hm-delay,0ms) + 160ms) backwards}
+body.hm-motion .research-card-v2 .research-explore-btn>span{display:inline-block;transition:transform .25s ease}
+body.hm-motion .research-card-v2:focus-visible{animation:none;opacity:1;transform:translateY(-4px)}
+body.hm-motion .research-card-v2:focus-visible .research-explore-btn>span{transform:translate(3px,-3px)}
+body.hm-motion .hm-played.hm-history-copy{animation:hm-history-copy .8s var(--hm-delay,0ms) backwards}
+body.hm-motion .hm-played.hm-history-image{animation:hm-history-image 1.25s var(--hm-delay,0ms) backwards}
+body.hm-motion .home-history .figma-cta:focus-visible{transform:translateX(4px)}
+body.hm-motion .hm-played:focus-within{animation:none}
+}
+@media(prefers-reduced-motion:no-preference) and (hover:hover) and (pointer:fine){
+body.hm-motion .research-card-v2:hover{transform:translateY(-5px);transition:transform .28s ease,background .28s ease}
+body.hm-motion .research-card-v2:hover .research-explore-btn>span{transform:translate(3px,-3px)}
+body.hm-motion .research-card-v2:nth-child(1).hm-icon-replay .card-symbol{animation:hm-balance 1.15s both}
+body.hm-motion .research-card-v2:nth-child(2).hm-icon-replay .card-symbol{animation:hm-tempo 1.2s both}
+body.hm-motion .research-card-v2:nth-child(3).hm-icon-replay .card-symbol{animation:hm-world 1.05s both}
+body.hm-motion .home-history .figma-cta:hover{transform:translateX(4px)}
+}
+@media(prefers-reduced-motion:reduce){
+body.hm-motion .hm-pending,body.hm-motion .hm-played{opacity:1!important;animation:none!important;transform:none!important;clip-path:none!important}
+body.hm-motion .hero .hero-copy,body.hm-motion .hero .hero-video,body.hm-motion .hero img.hero-bg{transform:none!important;opacity:1!important}
+body.hm-motion .intro-quote strong,body.hm-motion .intro-quote em{opacity:1!important;text-shadow:none!important}
+body .research-card-v2:hover,body .research-card-v2:hover .card-symbol,body .research-card:hover .research-explore-btn,body .home-history .figma-cta:hover{transform:none!important;transition:none!important}
+}
+</style></head><body><a class="skip-link" href="#main-content">Skip to content</a><header class="site-header"><div class="header-inner"><a class="site-brand" href="index.html" aria-label="Baethoven homepage"><img class="brand-avatar" src="assets/logo-portrait.png" alt=""><img class="brand-name" src="assets/logo-wordmark.png" alt="Baethoven"></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-navigation">☰ <span class="sr-only">Menu</span></button><nav id="main-navigation" class="main-nav" aria-label="Main navigation"><a href="narrative.html">NARRATIVE</a><a href="timeline.html">TIMELINE</a><a href="data-critique.html">DATA CRITIQUE</a><a href="source.html">SOURCE</a><a href="about.html">ABOUT</a></nav></div></header><div class="header-offset" id="page-top"></div><main id="main-content">
 <section class="hero" aria-labelledby="hero-heading"><video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/hero-orchestra.png" aria-hidden="true"><source src="HeroVid.mp4" type="video/mp4"></video><img class="hero-bg" src="assets/hero-orchestra.png" alt="Historical black-and-white photograph of an orchestra performing"><div class="hero-copy"><p class="hero-before reveal">Who Has</p><h1 id="hero-heading" class="reveal"><span>NEW YORK</span><span>PHILHARMONIC</span></h1><p class="hero-after reveal">Made Room For?</p></div></section>
 <section class="quote-section"><div class="container"><p class="intro-quote reveal"><strong>National identity</strong> and <strong>systemic discrimination</strong> always underlie major power structures throughout history. This project explores changes in <strong>representation</strong> of <em>minority composer</em> groups in contribution to the New York Philharmonic.</p></div></section>
 <section class="about-intro container" aria-labelledby="about-nyphil"><h2 id="about-nyphil" class="reveal">What is the New York Philharmonic Orchestra?</h2><div class="about-intro-copy reveal"><p>The Philharmonic-Symphony Society of New York is the oldest symphony orchestra existing in the United States. It was formed in 1842 and has been home to legendary performances, music directors, and conductors. The Philharmonic is currently based in David Geffen Hall in New York City, following several location changes throughout its history.</p><p>The Philharmonic has served as a safe haven for many Americans throughout history, acting as a place where people can get away to enjoy high quality music by talented musicians of their era. As a leader in musical life not only in the United States but across the globe, the Philharmonic performs internationally in regions including Europe, South America, Asia. Considering the size of the orchestra and its massive global reach, understanding whose voices are heard on stage reveal how the Philharmonic has evolved alongside an evolving society. The ensemble ultimately holds major power in deciding whose voices and works are elevated, raising the question of <strong>who the New York Philharmonic has actually made room for, both on stage and in the audience, from 1842 to today.</strong></p></div><img class="about-intro-image reveal" src="assets/avery-fisher-hall.png" alt="Interior view of Avery Fisher Hall during an orchestra performance"></section>
-<section class="questions" aria-labelledby="research-heading"><div class="container"><p class="eyebrow-rule reveal">Our Research Questions</p><h2 id="research-heading" class="reveal">Who has the New York Philharmonic made room for, on stage and in the audience, from 1842 to today?</h2><div class="research-grid"><a class="research-card research-card-v2 reveal" href="narrative.html#gender"><span class="card-top"><img class="card-symbol icon-image" src="assets/figma-gender.svg" width="43" height="43" alt="" aria-hidden="true"><span class="card-label">Sub Question <b>01</b></span></span><h3>Gender Representation</h3><p>How has the representation of female performers and composers in NY Philharmonic performances changed over time?</p><span class="research-explore-btn" aria-hidden="true">Explore <span>↗</span></span></a><a class="research-card research-card-v2 reveal" href="narrative.html#composers"><span class="card-top"><img class="card-symbol icon-image" src="assets/figma-composers.svg" width="43" height="43" alt="" aria-hidden="true"><span class="card-label">Sub Question <b>02</b></span></span><h3>Composer Frequency</h3><p>How have the most frequently appearing composers changed over time, and during what time period were they most influential?</p><span class="research-explore-btn" aria-hidden="true">Explore <span>↗</span></span></a><a class="research-card research-card-v2 reveal" href="timeline.html"><span class="card-top"><img class="card-symbol icon-image" src="assets/figma-war.svg" width="42" height="42" alt="" aria-hidden="true"><span class="card-label">Sub Question <b>03</b></span></span><h3>World War I</h3><p>Did World War I change how much German music the Philharmonic played, and what does it show about music as well as national identity?</p><span class="research-explore-btn" aria-hidden="true">Explore <span>↗</span></span></a></div></div></section><section class="home-history container reveal"><div class="home-history-copy"><p class="figma-eyebrow">A JOURNEY THROUGH HISTORY</p><h2>When History Shapes Music</h2><p>Music does not exist in isolation. Discover how world events and national identity shaped the New York Philharmonic’s musical selections.</p><a class="figma-cta" href="timeline.html">Explore the Timeline</a></div><div class="home-history-visual"><img src="assets/home-history-preview.png" alt="Timeline preview comparing World Events and The Philharmonic in 1842, 1911, and 1914" loading="lazy" decoding="async"></div></section></main><footer class="site-footer"><div class="footer-inner"><div class="footer-about"><a href="index.html" aria-label="Baethoven homepage"><img src="assets/logo-wordmark.png" alt="Baethoven"></a><p>This site is a project made by UCLA undergraduate students through Digital Humanities 101 course</p></div><div class="footer-map"><h2>Site Map</h2><nav class="footer-links" aria-label="Footer navigation"><a href="narrative.html">Narrative</a><a href="timeline.html">Timeline</a><a href="data-critique.html">Data Critique</a><a href="source.html">Source</a><a href="about.html">About</a></nav></div></div></footer><button type="button" class="back-top" aria-label="Scroll to top">To the Top</button></body></html>
+<section class="questions" aria-labelledby="research-heading"><div class="container"><p class="eyebrow-rule reveal">Our Research Questions</p><h2 id="research-heading" class="reveal">Who has the New York Philharmonic made room for, on stage and in the audience, from 1842 to today?</h2><div class="research-grid"><a class="research-card research-card-v2 reveal" href="narrative.html#gender"><span class="card-top"><img class="card-symbol icon-image" src="assets/figma-gender.svg" width="43" height="43" alt="" aria-hidden="true"><span class="card-label">Sub Question <b>01</b></span></span><h3>Gender Representation</h3><p>How has the representation of female performers and composers in NY Philharmonic performances changed over time?</p><span class="research-explore-btn" aria-hidden="true">Explore <span>↗</span></span></a><a class="research-card research-card-v2 reveal" href="narrative.html#composers"><span class="card-top"><img class="card-symbol icon-image" src="assets/figma-composers.svg" width="43" height="43" alt="" aria-hidden="true"><span class="card-label">Sub Question <b>02</b></span></span><h3>Composer Frequency</h3><p>How have the most frequently appearing composers changed over time, and during what time period were they most influential?</p><span class="research-explore-btn" aria-hidden="true">Explore <span>↗</span></span></a><a class="research-card research-card-v2 reveal" href="timeline.html"><span class="card-top"><img class="card-symbol icon-image" src="assets/figma-war.svg" width="42" height="42" alt="" aria-hidden="true"><span class="card-label">Sub Question <b>03</b></span></span><h3>World War I</h3><p>Did World War I change how much German music the Philharmonic played, and what does it show about music as well as national identity?</p><span class="research-explore-btn" aria-hidden="true">Explore <span>↗</span></span></a></div></div></section><section class="home-history container reveal"><div class="home-history-copy"><p class="figma-eyebrow">A JOURNEY THROUGH HISTORY</p><h2>When History Shapes Music</h2><p>Music does not exist in isolation. Discover how world events and national identity shaped the New York Philharmonic’s musical selections.</p><a class="figma-cta" href="timeline.html">Explore the Timeline</a></div><div class="home-history-visual"><img src="assets/home-history-preview.png" alt="Timeline preview comparing World Events and The Philharmonic in 1842, 1911, and 1914" loading="lazy" decoding="async"></div></section></main><footer class="site-footer"><div class="footer-inner"><div class="footer-about"><a href="index.html" aria-label="Baethoven homepage"><img src="assets/logo-wordmark.png" alt="Baethoven"></a><p>This site is a project made by UCLA undergraduate students through Digital Humanities 101 course</p></div><div class="footer-map"><h2>Site Map</h2><nav class="footer-links" aria-label="Footer navigation"><a href="narrative.html">Narrative</a><a href="timeline.html">Timeline</a><a href="data-critique.html">Data Critique</a><a href="source.html">Source</a><a href="about.html">About</a></nav></div></div></footer><button type="button" class="back-top" aria-label="Scroll to top">To the Top</button>
+<script id="main-overture-script">
+(function(){
+ 'use strict';
+ var reduced=matchMedia('(prefers-reduced-motion: reduce)');
+ if(reduced.matches||!('IntersectionObserver' in window))return;
+ var body=document.body,groups=new Map(),managed=[];
+ var hero=document.querySelector('.hero'),quote=document.querySelector('.intro-quote');
+ var words=quote?Array.from(quote.querySelectorAll('strong,em')):[];
+ function prepare(el,type,delay){
+   if(!el)return null;
+   el.classList.remove('reveal');
+   el.classList.add('hm-pending',type);
+   el.style.setProperty('--hm-delay',delay+'ms');
+   managed.push(el);
+   return el;
+ }
+ function register(trigger,items){if(trigger){items=items.filter(Boolean);if(items.length)groups.set(trigger,items);}}
+ function play(trigger){
+   (groups.get(trigger)||[]).forEach(function(el){el.classList.remove('hm-pending');el.classList.add('hm-played');});
+   groups.delete(trigger);
+ }
+ function q(s){return document.querySelector(s);}
+ function unmanage(el){if(el)el.classList.remove('reveal');}
+ var headline=q('.hero h1');unmanage(headline);
+ register(hero,[prepare(q('.hero-before'),'hm-rise',120),prepare(q('.hero h1 span:first-child'),'hm-title',420),prepare(q('.hero h1 span:nth-child(2)'),'hm-title',680),prepare(q('.hero-after'),'hm-rise',1050)]);
+ /* Keep the full statement legible while the four existing emphasized words receive a scroll cue. */
+ unmanage(quote);
+ var archiveTitle=q('.about-intro h2'),archiveCopy=q('.about-intro-copy'),archiveImage=q('.about-intro-image');
+ register(archiveTitle,[prepare(archiveTitle,'hm-rise',0)]);
+ register(archiveCopy,[prepare(archiveCopy,'hm-rise',80)]);
+ register(archiveImage,[prepare(archiveImage,'hm-archive',180)]);
+ var rule=q('.questions .eyebrow-rule'),question=q('#research-heading');
+ register(rule,[prepare(rule,'hm-rise',0)]);
+ register(question,[prepare(question,'hm-question',180)]);
+ var cards=Array.from(document.querySelectorAll('.research-grid .research-card-v2'));
+ function columns(){var g=q('.research-grid');return g?Math.max(1,getComputedStyle(g).gridTemplateColumns.trim().split(/\s+/).length):1;}
+ cards.forEach(function(card,i){
+   register(card,[prepare(card,'hm-rise',(i%columns())*140)]);
+   card.addEventListener('pointerenter',function(e){
+     if(e.pointerType==='touch'||reduced.matches||!card.classList.contains('hm-played'))return;
+     card.classList.remove('hm-icon-replay');
+     void card.offsetWidth;
+     card.classList.add('hm-icon-replay');
+   });
+ });
+ var history=q('.home-history'),historyCopy=q('.home-history-copy'),historyImage=q('.home-history-visual img');
+ unmanage(history);
+ register(historyCopy,[prepare(historyCopy,'hm-history-copy',0)]);
+ register(historyImage,[prepare(historyImage,'hm-history-image',220)]);
+ var observer=new IntersectionObserver(function(entries){
+   entries.forEach(function(e){if(e.isIntersecting){play(e.target);observer.unobserve(e.target);}});
+ },{threshold:0,rootMargin:'0px 0px -6% 0px'});
+ body.classList.add('hm-motion');
+ groups.forEach(function(items,trigger){observer.observe(trigger);});
+ if(hero&&hero.getBoundingClientRect().bottom>0&&hero.getBoundingClientRect().top<innerHeight){play(hero);observer.unobserve(hero);}
+ var desktop=matchMedia('(min-width: 901px) and (pointer: fine)'),queued=false;
+ function clamp(n){return Math.max(0,Math.min(1,n));}
+ function draw(){
+   queued=false;
+   if(reduced.matches)return;
+   if(hero){
+     var rect=hero.getBoundingClientRect();
+     var header=q('.site-header'),top=header?header.getBoundingClientRect().bottom:0;
+     var progress=clamp((top-rect.top)/Math.max(1,rect.height));
+     var p=desktop.matches?progress:0;
+     hero.style.setProperty('--hm-copy-y',(p*24).toFixed(2)+'px');
+     hero.style.setProperty('--hm-copy-opacity',String(1-p*.78));
+     hero.style.setProperty('--hm-media-scale',String(1+p*.12));
+     hero.style.setProperty('--hm-media-y',(p*rect.height*.035).toFixed(2)+'px');
+   }
+   if(quote){
+     var box=quote.getBoundingClientRect();
+     var journey=clamp((innerHeight*.92-box.top)/Math.max(1,box.height+innerHeight*.38));
+     words.forEach(function(word,i){
+       var phase=clamp((journey-i*.13)/.38);
+       var glow=Math.sin(Math.PI*phase)*2.5;
+       word.style.setProperty('--hm-word-opacity',String(.84+.16*phase));
+       word.style.setProperty('--hm-word-glow',glow.toFixed(2)+'px');
+     });
+   }
+ }
+ function queue(){if(!queued){queued=true;requestAnimationFrame(draw);}}
+ addEventListener('scroll',queue,{passive:true});addEventListener('resize',queue);queue();
+ document.addEventListener('focusin',function(e){
+   var trigger=e.target.closest('.research-card-v2,.home-history-copy');
+   if(trigger&&groups.has(trigger)){play(trigger);observer.unobserve(trigger);}
+ });
+ function stop(){
+   if(!reduced.matches)return;
+   observer.disconnect();
+   managed.forEach(function(el){el.classList.remove('hm-pending','hm-played','hm-icon-replay');});
+   groups.clear();body.classList.remove('hm-motion');
+   var video=q('.hero-video');if(video){video.pause();video.removeAttribute('autoplay');}
+ }
+ if(reduced.addEventListener)reduced.addEventListener('change',stop);else if(reduced.addListener)reduced.addListener(stop);
+})();
+</script></body></html>
